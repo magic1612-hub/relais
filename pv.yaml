@@ -12,8 +12,9 @@ spec:
   claimRef:
     namespace: sandy
     name: relais-data
-  local:
+  hostPath:
     path: /var/lib/relais-sandy
+    type: DirectoryOrCreate
   nodeAffinity:
     required:
       nodeSelectorTerms:
